@@ -1,0 +1,37 @@
+{
+  "name": "crap4ts",
+  "version": "0.1.0",
+  "description": "CRAP (Change Risk Anti-Pattern) metric for TypeScript and JavaScript projects",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "crap4ts": "dist/index.js"
+  },
+  "main": "dist/core.js",
+  "types": "dist/core.d.ts",
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "crap": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "typescript": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vitest/coverage-v8": "^1.6.0",
+    "tsx": "^4.7.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
